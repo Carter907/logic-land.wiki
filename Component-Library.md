@@ -2,6 +2,7 @@ Here is a schematic of different Svelte Components and their purposes
 
 
 #### Structure
+```
 src/lib
 ├── index.ts
 ├── logic
@@ -13,6 +14,7 @@ src/lib
 ├── Nav.svelte
 ├── Sidebar.svelte
 └── SideMenu.svelte
+```
 
 SideMenu
 - The SideMenu of the application
