@@ -12,14 +12,14 @@ src/lib
 ├── mathjax
 │  └── mathjax.svelte.ts
 ├── Nav.svelte
-├── Sidebar.svelte
+├── ReferenceEntry.svelte
 └── SideMenu.svelte
 ```
 
 SideMenu
 - The SideMenu of the application
 
-Sidebar
+ReferenceEntry
 - Each Entry in the Sidebar Reference
 
 mathjax
