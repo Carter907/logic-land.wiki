@@ -1,1 +1,27 @@
 Here is a schematic of different Svelte Components and their purposes
+
+
+#### Structure
+src/lib
+├── index.ts
+├── logic
+│  ├── Conjunction.svelte
+│  ├── Disjunction.svelte
+│  └── Implication.svelte
+├── mathjax
+│  └── mathjax.svelte.ts
+├── Nav.svelte
+├── Sidebar.svelte
+└── SideMenu.svelte
+
+SideMenu
+- The SideMenu of the application
+
+Sidebar
+- Each Entry in the Sidebar Reference
+
+mathjax
+- directory for housing mathjax abstractions and setup.
+
+logic
+- directory for housing logic display components
