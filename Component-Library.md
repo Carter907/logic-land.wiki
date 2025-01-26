@@ -1,0 +1,1 @@
+Here is a schematic of different Svelte Components and their purposes
